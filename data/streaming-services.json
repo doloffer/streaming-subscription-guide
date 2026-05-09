@@ -1,0 +1,36 @@
+{
+  "last_updated": "2026-05-09",
+  "notes": "价格、片库和地区可用性以官网为准。",
+  "services": [
+    {
+      "slug": "netflix",
+      "name": "Netflix",
+      "primary_usecase": "影视剧、电影和纪录片",
+      "guide": "docs/netflix.md"
+    },
+    {
+      "slug": "youtube-premium",
+      "name": "YouTube Premium",
+      "primary_usecase": "YouTube 无广告观看、音乐和创作者内容",
+      "guide": "docs/youtube-premium.md"
+    },
+    {
+      "slug": "disney-plus",
+      "name": "Disney+",
+      "primary_usecase": "迪士尼、漫威、皮克斯、星战等内容",
+      "guide": "docs/disney-plus.md"
+    },
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "primary_usecase": "音乐、播客和歌单推荐",
+      "guide": "docs/spotify.md"
+    },
+    {
+      "slug": "hbo",
+      "name": "HBO / Max",
+      "primary_usecase": "HBO 剧集、电影和部分综合娱乐内容",
+      "guide": "docs/hbo.md"
+    }
+  ]
+}

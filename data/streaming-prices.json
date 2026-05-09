@@ -1,0 +1,141 @@
+{
+  "last_updated": "2026-05-09",
+  "currency_note": "价格字段默认留空，维护时请以官方页面核验后填写。",
+  "items": [
+    {
+      "product": "Netflix",
+      "slug": "netflix",
+      "region": "global-or-official",
+      "plans": [
+        {
+          "name": "Basic / entry",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        },
+        {
+          "name": "Standard / premium",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        }
+      ]
+    },
+    {
+      "product": "YouTube Premium",
+      "slug": "youtube-premium",
+      "region": "global-or-official",
+      "plans": [
+        {
+          "name": "Basic / entry",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        },
+        {
+          "name": "Standard / premium",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        }
+      ]
+    },
+    {
+      "product": "Disney+",
+      "slug": "disney-plus",
+      "region": "global-or-official",
+      "plans": [
+        {
+          "name": "Basic / entry",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        },
+        {
+          "name": "Standard / premium",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        }
+      ]
+    },
+    {
+      "product": "Spotify",
+      "slug": "spotify",
+      "region": "global-or-official",
+      "plans": [
+        {
+          "name": "Basic / entry",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        },
+        {
+          "name": "Standard / premium",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        }
+      ]
+    },
+    {
+      "product": "HBO / Max",
+      "slug": "hbo",
+      "region": "global-or-official",
+      "plans": [
+        {
+          "name": "Basic / entry",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        },
+        {
+          "name": "Standard / premium",
+          "price": {
+            "amount": null,
+            "currency": null
+          },
+          "billing_cycle": "monthly-or-yearly",
+          "last_checked": "2026-05-09",
+          "notes": "以官网为准"
+        }
+      ]
+    }
+  ]
+}

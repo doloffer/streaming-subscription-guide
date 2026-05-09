@@ -1,0 +1,25 @@
+{
+  "last_updated": "2026-05-09",
+  "regions": [
+    {
+      "code": "US",
+      "name": "United States",
+      "notes": "示例地区，请按实际维护"
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "notes": "示例地区，请按实际维护"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "notes": "示例地区，请按实际维护"
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "notes": "示例地区，请按实际维护"
+    }
+  ]
+}
